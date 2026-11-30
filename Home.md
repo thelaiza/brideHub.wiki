@@ -21,7 +21,7 @@ Projeto de TCC — Engenharia de Software, Católica SC. Autora: Laíza Carolina
 
 ## Visão geral do sistema
 
-O BrideHub é voltado para a noiva (ou casal) que organiza o próprio casamento, em torno de seis módulos principais:
+O BrideHub é voltado para a noiva (ou casal) que organiza o próprio casamento, em torno de cinco módulos principais:
 
 - **Convidados** — cadastro e controle da lista de convidados.
 - **Mesas** — organização dos convidados nas mesas da festa.
